@@ -1,6 +1,5 @@
 # Hospital Analytics Dashboard | Power BI Project
-
-![Hospital Operations dashboard](screenshots/Hospital%20Operations.png)
+https://github.com/anupama2816/Hospital-Analytics-Dashboard/blob/main/Hospital-Analytics-Dashboard/screenshots/Doctor%20Performance.png
 
 An end-to-end Power BI project that turns five raw hospital tables into a single data model and a four-page interactive dashboard. It answers four management questions: **who the patients are, how busy the hospital is, where the money is stuck, and how the doctors perform.**
 
